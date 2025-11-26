@@ -1,0 +1,77 @@
+[
+  {
+    "id": "about",
+    "question": "What is AT Digital?",
+    "answer": "AT Digital provides web development, AI solutions, and digital marketing services to help businesses grow online."
+  },
+  {
+    "id": "team",
+    "question": "Who is AT Digital?",
+    "answer": "We are a team of developers, designers, and AI specialists committed to delivering innovative digital solutions."
+  },
+  {
+    "id": "services_overview",
+    "question": "What services do you offer?",
+    "answer": "We provide web development, AI/ML solutions, and digital marketing to help businesses grow online."
+  },
+  {
+    "id": "ai_services",
+    "question": "What AI/ML services do you provide?",
+    "answer": "Our AI/ML services include custom models for automation, predictive analytics, and chatbot integration."
+  },
+  {
+    "id": "automation",
+    "question": "Do you build automation models?",
+    "answer": "Yes. Our AI/ML services include custom models for automation."
+  },
+  {
+    "id": "predictive_analytics",
+    "question": "Do you offer predictive analytics?",
+    "answer": "Yes. Our AI/ML services include predictive analytics for better decision-making."
+  },
+  {
+    "id": "chatbots",
+    "question": "Do you integrate chatbots?",
+    "answer": "Yes. Our AI/ML services include chatbot integration."
+  },
+  {
+    "id": "web_stack",
+    "question": "What web technologies do you use?",
+    "answer": "We build responsive websites using React, Next.js, and headless CMS solutions like Prismic."
+  },
+  {
+    "id": "nextjs",
+    "question": "Do you use Next.js?",
+    "answer": "Yes. We build responsive websites using frameworks like React and Next.js."
+  },
+  {
+    "id": "prismic",
+    "question": "Do you use a headless CMS?",
+    "answer": "Yes. We use headless CMS solutions like Prismic."
+  },
+  {
+    "id": "marketing_services",
+    "question": "What do your digital marketing services cover?",
+    "answer": "Our digital marketing services cover SEO, social media campaigns, content creation, and performance analytics."
+  },
+  {
+    "id": "seo_help",
+    "question": "Can you improve SEO?",
+    "answer": "Yes. We offer SEO under digital marketing and our blog shares SEO tips on optimizing images, metadata, performance, and content."
+  },
+  {
+    "id": "seo_tips",
+    "question": "What are some SEO tips?",
+    "answer": "Improving SEO involves optimizing images, metadata, performance, and content for better ranking."
+  },
+  {
+    "id": "contact_email",
+    "question": "What is your contact email?",
+    "answer": "You can reach us via email at contact@atdigital.io."
+  },
+  {
+    "id": "contact_methods",
+    "question": "How can I contact you?",
+    "answer": "Email contact@atdigital.io or use the contact form on our website."
+  }
+]
